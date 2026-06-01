@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bab Sharqi AI Marketing OS</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial;
+    background:#050914;
+    color:#fff;
+}
+
+/* TOP BAR */
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    padding:18px 25px;
+    background:#0d1426;
+    border-bottom:1px solid #1c2a4a;
+}
+
+.title{font-size:18px;font-weight:bold;}
+.mode{color:#2b6fff;font-size:12px;}
+
+/* KPI GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(6,1fr);
+    gap:10px;
+    padding:20px;
+}
+
+.card{
+    background:#101a33;
+    padding:12px;
+    border-radius:12px;
+}
+
+.metric{font-size:11px;color:#9aa4b2;}
+.value{font-size:18px;font-weight:bold;margin-top:6px;}
+
+.red{color:#ff4d4d;}
+.green{color:#2bff88;}
+.blue{color:#2b6fff}
+
+/* MAIN */
+.main{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:15px;
+    padding:20px;
+}
+
+/* PANELS */
+.panel{
+    background:#101a33;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:15px;
+}
+
+/* FUNNEL */
+.funnel{
+    display:flex;
+    gap:8px;
+}
+
+.step{
+    flex:1;
+    background:#0d1426;
+    padding:10px;
+    border-radius:10px;
+    text-align:center;
+}
+
+/* INSIGHT ENGINE */
+.ai-box{
+    background:#0d1426;
+    padding:15px;
+    border-left:4px solid #2b6fff;
+    border-radius:10px;
+}
+
+.badge{
+    background:#2b6fff;
+    padding:4px 10px;
+    font-size:11px;
+    border-radius:8px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+<div class="title">Bab Sharqi – AI Marketing OS</div>
+<div class="mode">SaaS Intelligence Mode</div>
+</div>
+
+<!-- KPI LAYER -->
+<div class="grid">
+
+<div class="card">
+<div class="metric">Revenue Drop</div>
+<div class="value red">-79%</div>
+</div>
+
+<div class="card">
+<div class="metric">ROAS</div>
+<div class="value red">1.44 → 0.73</div>
+</div>
+
+<div class="card">
+<div class="metric">CPA Spike</div>
+<div class="value red">109 → 265</div>
+</div>
+
+<div class="card">
+<div class="metric">CPC Explosion</div>
+<div class="value red">+131%</div>
+</div>
+
+<div class="card">
+<div class="metric">Purchases</div>
+<div class="value red">42 → 7</div>
+</div>
+
+<div class="card">
+<div class="metric">Traffic Loss</div>
+<div class="value red">-80%</div>
+</div>
+
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+<!-- LEFT -->
+<div>
+
+<div class="panel">
+<h3>Performance Funnel Intelligence</h3>
+
+<div class="funnel">
+<div class="step">Clicks<br><b>5207 → 912</b></div>
+<div class="step">LPV<br><b>2563 → 344</b></div>
+<div class="step">ATC<br><b>311 → 63</b></div>
+<div class="step">IC<br><b>293 → 68</b></div>
+<div class="step">Purchases<br><b>42 → 7</b></div>
+</div>
+
+</div>
+
+<div class="panel">
+<h3>AI Diagnosis Engine</h3>
+
+<div class="ai-box">
+
+<span class="badge">ROOT CAUSE DETECTED</span>
+
+<p style="margin-top:10px">
+
+The performance drop is NOT caused by creative fatigue.<br><br>
+
+<b>Primary Issue:</b><br>
+<span class="red">Traffic quality degradation + auction cost inflation</span><br><br>
+
+<b>System Findings:</b>
+<ul>
+<li>CTR stayed stable → creative still working</li>
+<li>CPC increased 131% → audience or auction pressure issue</li>
+<li>LPV drop confirms weak landing traffic quality</li>
+<li>ATC ratio improved → product still strong</li>
+</ul>
+
+<b>AI Conclusion:</b><br>
+The system lost scaling efficiency, not conversion ability.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- RIGHT -->
+<div>
+
+<div class="panel">
+<h3>Health Score</h3>
+<h1 class="red">5.9 / 10</h1>
+<p>Performance instability detected</p>
+</div>
+
+<div class="panel">
+<h3>System Recommendation</h3>
+
+<ul>
+<li class="green">Rebuild broad audiences</li>
+<li class="green">Restart scaling campaigns</li>
+<li class="green">Reduce CPC pressure via expansion</li>
+<li class="green">Rebalance budget distribution</li>
+</ul>
+
+</div>
+
+<div class="panel">
+<h3>AI Decision Layer</h3>
+
+<p>
+Suggested Action Priority:
+<br><br>
+
+1. Audience Expansion (HIGH)<br>
+2. Creative Refresh (LOW)<br>
+3. Budget Redistribution (HIGH)<br>
+4. Landing Page Optimization (MEDIUM)
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
